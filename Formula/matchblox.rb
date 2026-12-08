@@ -1,4 +1,4 @@
-# Written by .github/scripts/packages.sh in blox-eng/matchblox for v0.79.4. Do not edit:
+# Written by .github/scripts/packages.sh in blox-eng/matchblox for v0.80.0. Do not edit:
 # the next release writes it again.
 class Matchblox < Formula
   desc "One terminal console for every AI coding agent you run"
@@ -9,23 +9,23 @@ class Matchblox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/blox-eng/matchblox/releases/download/v0.79.4/matchblox-darwin-arm64"
-      sha256 "bc38c139284f86d3fbfe5a1800ca6a30c226342ab404bb36bd80af1ac724b14c"
+      url "https://github.com/blox-eng/matchblox/releases/download/v0.80.0/matchblox-darwin-arm64"
+      sha256 "5b8c8e35ccc1cd8223c5edebef44024bc21f0186446b8b3310f74f42c04f44d2"
     end
     on_intel do
-      url "https://github.com/blox-eng/matchblox/releases/download/v0.79.4/matchblox-darwin-amd64"
-      sha256 "75c037d92a14c3917e5de9422709a0c2cc7ef22182218c1fb3b8096e30a02c97"
+      url "https://github.com/blox-eng/matchblox/releases/download/v0.80.0/matchblox-darwin-amd64"
+      sha256 "662764aedb506e7a34b217fe11d7985ec4ae5ed2cbf1d898a5218f11d95b3540"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/blox-eng/matchblox/releases/download/v0.79.4/matchblox-linux-arm64"
-      sha256 "8763fc3cada299600175b8a821527733a13820e88d841408dccbe8dc4b79026c"
+      url "https://github.com/blox-eng/matchblox/releases/download/v0.80.0/matchblox-linux-arm64"
+      sha256 "92b3d74b29f10a1b1133b84ed6a60d07e8a6648fba4f953f3304182eba7815cc"
     end
     on_intel do
-      url "https://github.com/blox-eng/matchblox/releases/download/v0.79.4/matchblox-linux-amd64"
-      sha256 "d6b1501032df4e48c4664528698f43992c3856305d1aa250915df608b26575e2"
+      url "https://github.com/blox-eng/matchblox/releases/download/v0.80.0/matchblox-linux-amd64"
+      sha256 "3007967fc5dbee6438c165208514c56ae260c7f0af125a3093edc671d4b3fd6a"
     end
   end
 
